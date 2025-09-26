@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "establecimientos",
+  "info": {
+    "singularName": "establecimiento",
+    "pluralName": "establecimientos",
+    "displayName": "Establecimiento"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "nombre": {
+      "type": "string"
+    }
+  }
+}
